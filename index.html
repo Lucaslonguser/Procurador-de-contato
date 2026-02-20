@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" type="image/png" href="src/iconAba.jpg">
+  <title>mini projeto</title>
+</head>
+
+<body>
+
+
+  <div>
+    <main>
+      <section id="containerSection">
+
+
+        <div class="title">
+          <h1>Mini projeto</h1>
+          <label for="text" class="paragraph">Procurador de contato</label>
+                  <div class="line">-</div>
+        </div>
+
+
+
+        <form id="meuForm">
+          <input type="text" placeholder="Quem deseja buscar?">
+          <button type="submit">Executar ação</button>
+          <button type="button" class="clear">Apagar</button>
+        </form>
+
+
+        <div class="style">
+          <div class="labelDirection">
+            <label for="meuSelect" class="modo">Modo</label>
+          </div>
+
+          <div class="optionsContainer">
+            <select id="meuSelect">
+              <option value="1">1 - Buscar contato</option>
+              <option value="2">2 - Mostrar todos os contatos</option>
+              <option value="3">3 - Contagem regressiva antes da busca</option>
+            </select>
+          </div>
+
+
+          <section id="result">
+            <h2>Resultado</h2>
+            <h3 class="qtdContato"></h3>
+            <div class="contatoProcurado">
+              <p class="procurar"></p>
+            </div>
+            <div class="allContatos">
+              <p class="todos"></p>
+            </div>
+            <div class="contagemRegressiva">
+              <p class="contagem"></p>
+            </div>
+
+          </section>
+        </div>
+
+      </section>
+    </main>
+
+</body>
+<script src="script.js"></script>
+
+</html>
